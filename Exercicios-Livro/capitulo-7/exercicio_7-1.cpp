@@ -139,5 +139,11 @@ int main() {
     cout << ">> Grafo C: ";
     bellmanFord(5, C);
 
+    // Teste extra com ciclo negativo
+    C[3].peso = -2;
+
+    cout << ">> Grafo C negativo: ";
+    bellmanFord(5, C);
+    
     return 0;
 }
