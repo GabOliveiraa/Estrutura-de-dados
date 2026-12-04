@@ -3,6 +3,11 @@
 using namespace std;
 
 // Exercicio 7.1 - Caminho minimo em grafos
+// O gabarito do livro possui um erro.
+// O ciclo tem peso 2 + 2 - 1 = 3.
+// Conforme a errata oficial, existe um caminho minimo.
+// Resultado: 4.
+// Fonte: https://www.adit.io/errata-edition-1.html
 
 const int INF = 9999;
 
